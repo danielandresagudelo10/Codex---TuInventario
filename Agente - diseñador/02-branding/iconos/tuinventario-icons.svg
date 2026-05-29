@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+  <symbol id="icon-product" viewBox="0 0 24 24" fill="none">
+    <path d="M4.5 8.5L12 4L19.5 8.5V16L12 20L4.5 16V8.5Z" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M12 20V12.2" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
+    <path d="M4.8 8.6L12 12.3L19.2 8.6" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="icon-movement" viewBox="0 0 24 24" fill="none">
+    <path d="M6 7H17.5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
+    <path d="M14.5 4L17.5 7L14.5 10" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M18 17H6.5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
+    <path d="M9.5 14L6.5 17L9.5 20" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="icon-alert" viewBox="0 0 24 24" fill="none">
+    <path d="M12 4.5L20 19.5H4L12 4.5Z" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/>
+    <path d="M12 9V13.5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
+    <circle cx="12" cy="17" r="1" fill="currentColor"/>
+  </symbol>
+  <symbol id="icon-report" viewBox="0 0 24 24" fill="none">
+    <path d="M7 3.5H14L18.5 8V20.5H7V3.5Z" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/>
+    <path d="M14 3.5V8H18.5" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/>
+    <path d="M10 12H15.5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
+    <path d="M10 15.5H15.5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
+    <path d="M10 19H13" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="icon-location" viewBox="0 0 24 24" fill="none">
+    <path d="M12 20C15.5 16.6 18 13.8 18 10.5C18 7.186 15.314 4.5 12 4.5C8.686 4.5 6 7.186 6 10.5C6 13.8 8.5 16.6 12 20Z" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/>
+    <circle cx="12" cy="10.5" r="2.5" stroke="currentColor" stroke-width="1.75"/>
+  </symbol>
+</svg>

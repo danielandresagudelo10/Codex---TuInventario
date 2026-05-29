@@ -1,0 +1,30 @@
+<svg width="1180" height="360" viewBox="0 0 1180 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <title>TuInventario palette</title>
+  <rect width="1180" height="360" rx="28" fill="#F8FAFC"/>
+  <text x="48" y="64" fill="#1D2735" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="32" font-weight="700">Paleta vigente de TuInventario</text>
+  <text x="48" y="98" fill="#5B6676" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="18" font-weight="500">Tomada del frontend actual para branding y mockups compatibles</text>
+
+  <rect x="48" y="136" width="140" height="140" rx="24" fill="#F8FAFC" stroke="#D3DBE3" stroke-width="3"/>
+  <text x="48" y="304" fill="#1D2735" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="18" font-weight="600">Background</text>
+  <text x="48" y="328" fill="#5B6676" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="16">#F8FAFC</text>
+
+  <rect x="220" y="136" width="140" height="140" rx="24" fill="#1D2735"/>
+  <text x="220" y="304" fill="#1D2735" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="18" font-weight="600">Foreground</text>
+  <text x="220" y="328" fill="#5B6676" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="16">#1D2735</text>
+
+  <rect x="392" y="136" width="140" height="140" rx="24" fill="#1B7DA7"/>
+  <text x="392" y="304" fill="#1D2735" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="18" font-weight="600">Primary</text>
+  <text x="392" y="328" fill="#5B6676" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="16">#1B7DA7</text>
+
+  <rect x="564" y="136" width="140" height="140" rx="24" fill="#DFF1EA"/>
+  <text x="564" y="304" fill="#1D2735" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="18" font-weight="600">Secondary</text>
+  <text x="564" y="328" fill="#5B6676" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="16">#DFF1EA</text>
+
+  <rect x="736" y="136" width="140" height="140" rx="24" fill="#FEF4D7"/>
+  <text x="736" y="304" fill="#1D2735" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="18" font-weight="600">Accent</text>
+  <text x="736" y="328" fill="#5B6676" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="16">#FEF4D7</text>
+
+  <rect x="908" y="136" width="140" height="140" rx="24" fill="#020617"/>
+  <text x="908" y="304" fill="#1D2735" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="18" font-weight="600">Shell</text>
+  <text x="908" y="328" fill="#5B6676" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="16">#020617</text>
+</svg>

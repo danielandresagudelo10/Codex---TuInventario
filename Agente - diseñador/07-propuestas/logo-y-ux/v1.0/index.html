@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Propuesta UX + logos v1.0 - TuInventario</title>
+    <link rel="icon" href="../../../02-branding/logos/tuinventario-logo-mark.svg" type="image/svg+xml" />
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #f5f8fb;
+        --panel: #ffffff;
+        --line: #d8e1e8;
+        --text: #1d2735;
+        --muted: #5f7184;
+        --brand: #1b7da7;
+        --accent: #dff1ea;
+        --dark: #020617;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: "Segoe UI", Inter, system-ui, sans-serif;
+        background:
+          radial-gradient(circle at top right, rgba(27,125,167,0.12), transparent 28%),
+          linear-gradient(180deg, #f8fbfd 0%, #eef5f7 100%);
+        color: var(--text);
+      }
+      .page { max-width: 1180px; margin: 0 auto; padding: 48px 24px 64px; }
+      .hero, .block, .card {
+        background: rgba(255,255,255,0.94);
+        border: 1px solid var(--line);
+        border-radius: 28px;
+        box-shadow: 0 24px 60px rgba(15,23,42,0.08);
+      }
+      .hero, .block { padding: 28px; }
+      .hero-top {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+      }
+      .hero-top img {
+        width: 64px;
+        height: 64px;
+        border-radius: 18px;
+      }
+      .eyebrow {
+        margin: 0 0 8px;
+        text-transform: uppercase;
+        letter-spacing: 0.24em;
+        font-size: 12px;
+        color: var(--brand);
+        font-weight: 700;
+      }
+      h1, h2, h3, h4, p { margin: 0; }
+      h1 { font-size: clamp(2rem, 4vw, 3.2rem); line-height: 1.05; }
+      p { color: var(--muted); line-height: 1.6; }
+      .chips, .links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 18px;
+      }
+      .chip {
+        display: inline-flex;
+        padding: 8px 12px;
+        border-radius: 999px;
+        background: var(--accent);
+        color: var(--dark);
+        font-size: 0.78rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+      }
+      .links a, .doc-link {
+        color: var(--brand);
+        text-decoration: none;
+        font-weight: 700;
+      }
+      .block { margin-top: 24px; }
+      .pair-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+        gap: 18px;
+        margin-top: 18px;
+      }
+      .card {
+        overflow: hidden;
+      }
+      .label {
+        padding: 14px 18px 0;
+        font-size: 0.78rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+      }
+      .label.actual { color: #64748b; }
+      .label.proposed { color: var(--brand); }
+      .card img {
+        width: 100%;
+        display: block;
+        background: #f8fafc;
+      }
+      .card-body {
+        padding: 18px;
+      }
+      .card-body h4 { font-size: 1.06rem; }
+      .doc-box {
+        margin-top: 24px;
+        padding: 18px 20px;
+        border: 1px dashed #b9c7d4;
+        border-radius: 20px;
+        background: #f8fbfd;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="page">
+      <section class="hero">
+        <div class="hero-top">
+          <img src="../../../02-branding/logos/tuinventario-logo-mark.svg" alt="Logo TuInventario" />
+          <div>
+            <p class="eyebrow">Propuesta versionada</p>
+            <h1>Logo + UX v1.0</h1>
+          </div>
+        </div>
+        <p style="margin-top: 16px;">
+          Esta propuesta no convierte a TuInventario en otro producto. Toma la app real como base
+          y muestra una forma de integrar mejor la marca, el acceso, el shell y los reportes.
+        </p>
+        <div class="chips">
+          <span class="chip">4 frentes</span>
+          <span class="chip">0 modulos inventados</span>
+          <span class="chip">basado en UI real</span>
+        </div>
+        <div class="links">
+          <a href="#login">Login</a>
+          <a href="#dashboard">Dashboard</a>
+          <a href="#mobile">Mobile</a>
+          <a href="#reportes">Reportes</a>
+        </div>
+      </section>
+
+      <section class="block" id="login">
+        <p class="eyebrow">Pantalla 01</p>
+        <h2>Login con mejor presencia de marca</h2>
+        <p style="margin-top: 10px;">La propuesta mantiene la estructura del formulario y mejora la sensacion de confianza visual.</p>
+        <div class="pair-grid">
+          <article class="card">
+            <div class="label actual">Referencia real</div>
+            <img src="../../../06-auditorias-visuales/estado-base-2026-03/desktop/01-login.png" alt="Login actual" />
+            <div class="card-body">
+              <h4>Login actual</h4>
+              <p style="margin-top: 8px;">Pantalla real del sistema usada como base visual.</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="label proposed">Propuesta v1.0</div>
+            <img src="./previews/01-login-propuesta.png" alt="Propuesta de login" />
+            <div class="card-body">
+              <h4>Login propuesto</h4>
+              <p style="margin-top: 8px;">Integra el logo y la voz de marca sin cambiar el flujo principal.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="block" id="dashboard">
+        <p class="eyebrow">Pantalla 02</p>
+        <h2>Dashboard desktop con marca integrada</h2>
+        <p style="margin-top: 10px;">La propuesta usa el logo para firmar el producto, no para cambiar la arquitectura.</p>
+        <div class="pair-grid">
+          <article class="card">
+            <div class="label actual">Referencia real</div>
+            <img src="../../../06-auditorias-visuales/estado-base-2026-03/desktop/04-dashboard.png" alt="Dashboard actual" />
+            <div class="card-body">
+              <h4>Dashboard actual</h4>
+              <p style="margin-top: 8px;">Estado real de la app antes de aplicar branding extendido.</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="label proposed">Propuesta v1.0</div>
+            <img src="./previews/02-dashboard-propuesta.png" alt="Propuesta de dashboard" />
+            <div class="card-body">
+              <h4>Dashboard propuesto</h4>
+              <p style="margin-top: 8px;">Refuerza identidad visual y orientacion operativa sin crear funciones nuevas.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="block" id="mobile">
+        <p class="eyebrow">Pantalla 03</p>
+        <h2>Version movil con header mas reconocible</h2>
+        <p style="margin-top: 10px;">La propuesta se concentra en el encabezado y en la lectura compacta de marca.</p>
+        <div class="pair-grid">
+          <article class="card">
+            <div class="label actual">Referencia real</div>
+            <img src="../../../06-auditorias-visuales/estado-base-2026-03/mobile/02-dashboard.png" alt="Dashboard mobile actual" />
+            <div class="card-body">
+              <h4>Mobile actual</h4>
+              <p style="margin-top: 8px;">Base real del dashboard movil usada como referencia.</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="label proposed">Propuesta v1.0</div>
+            <img src="./previews/03-mobile-propuesta.png" alt="Propuesta mobile" />
+            <div class="card-body">
+              <h4>Mobile propuesto</h4>
+              <p style="margin-top: 8px;">Mejora reconocimiento de marca manteniendo la navegacion y el flujo actual.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="block" id="reportes">
+        <p class="eyebrow">Pantalla 04</p>
+        <h2>Reporte PDF con branding compatible</h2>
+        <p style="margin-top: 10px;">La tabla se conserva; el cambio ocurre en la cabecera, tono y presentacion del documento.</p>
+        <div class="pair-grid">
+          <article class="card">
+            <div class="label actual">Referencia real</div>
+            <img src="../../../04-reportes/muestras-actuales/inventario-operativo-actual-page1.png" alt="Reporte actual" />
+            <div class="card-body">
+              <h4>Reporte actual</h4>
+              <p style="margin-top: 8px;">Salida real descargada del proyecto sin alteraciones.</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="label proposed">Propuesta v1.0</div>
+            <img src="./previews/04-reportes-propuesta.png" alt="Propuesta de reporte" />
+            <div class="card-body">
+              <h4>Reporte propuesto</h4>
+              <p style="margin-top: 8px;">Introduce branding sin comprometer la lectura operativa del PDF.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="doc-box">
+        <p class="eyebrow">Documento de apoyo</p>
+        <h3>Resumen de cambios sugeridos</h3>
+        <p style="margin-top: 10px;">
+          Si necesitas ver el razonamiento de esta version, abre el documento detallado de propuesta.
+        </p>
+        <p style="margin-top: 14px;">
+          <a class="doc-link" href="./propuesta-cambios-ux-logo.md">Abrir propuesta-cambios-ux-logo.md</a>
+        </p>
+      </section>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Biblioteca de diseno - TuInventario</title>
+    <link rel="icon" href="./02-branding/logos/tuinventario-logo-mark.svg" type="image/svg+xml" />
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #f5f8fb;
+        --panel: #ffffff;
+        --line: #d8e1e8;
+        --text: #1d2735;
+        --muted: #5f7184;
+        --brand: #1b7da7;
+        --accent: #dff1ea;
+        --dark: #020617;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: "Segoe UI", Inter, system-ui, sans-serif;
+        background:
+          radial-gradient(circle at top right, rgba(27,125,167,0.12), transparent 28%),
+          linear-gradient(180deg, #f8fbfd 0%, #eef5f7 100%);
+        color: var(--text);
+      }
+      .page { max-width: 1120px; margin: 0 auto; padding: 48px 24px 64px; }
+      .hero, .card {
+        background: rgba(255,255,255,0.94);
+        border: 1px solid var(--line);
+        border-radius: 28px;
+        box-shadow: 0 24px 60px rgba(15,23,42,0.08);
+      }
+      .hero {
+        padding: 32px;
+        display: grid;
+        gap: 18px;
+      }
+      .hero-top {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+      }
+      .hero-top img {
+        width: 64px;
+        height: 64px;
+        border-radius: 18px;
+      }
+      .eyebrow {
+        margin: 0 0 8px;
+        text-transform: uppercase;
+        letter-spacing: 0.24em;
+        font-size: 12px;
+        color: var(--brand);
+        font-weight: 700;
+      }
+      h1, h2, h3, p { margin: 0; }
+      h1 { font-size: clamp(2rem, 4vw, 3.3rem); line-height: 1.05; }
+      .sub { max-width: 760px; color: var(--muted); font-size: 1.04rem; line-height: 1.65; }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 18px;
+        margin-top: 24px;
+      }
+      .card {
+        padding: 22px;
+        display: grid;
+        gap: 10px;
+      }
+      .card h3 { font-size: 1.1rem; }
+      .card p { color: var(--muted); line-height: 1.55; }
+      .chip {
+        display: inline-flex;
+        align-items: center;
+        width: fit-content;
+        padding: 8px 12px;
+        border-radius: 999px;
+        background: var(--accent);
+        color: var(--dark);
+        font-size: 0.78rem;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+      .cta {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        width: fit-content;
+        margin-top: 8px;
+        color: var(--brand);
+        font-weight: 700;
+      }
+      .list {
+        margin-top: 18px;
+        display: grid;
+        gap: 10px;
+        color: var(--muted);
+      }
+    </style>
+  </head>
+  <body>
+    <main class="page">
+      <section class="hero">
+        <div class="hero-top">
+          <img src="./02-branding/logos/tuinventario-logo-mark.svg" alt="Logo TuInventario" />
+          <div>
+            <p class="eyebrow">Portafolio UX/UI</p>
+            <h1>Biblioteca de diseno de TuInventario</h1>
+          </div>
+        </div>
+        <p class="sub">
+          Este espacio organiza la memoria visual del producto: branding, mockups reales,
+          propuestas por version, auditorias visuales y revisiones de implementacion.
+        </p>
+        <div class="list">
+          <span><strong>Proyecto fuente:</strong> TuInventario-app</span>
+          <span><strong>Modo de trabajo:</strong> referencia real separada de propuesta y revision</span>
+          <span><strong>Versionado:</strong> mockups y propuestas viven por version para no perder historial</span>
+        </div>
+      </section>
+
+      <section class="grid">
+        <a class="card" href="./01-documentacion/tuinventario-ux-audit.md">
+          <span class="chip">Documentacion</span>
+          <h3>Base UX y sistema visual</h3>
+          <p>Documentos de auditoria, alcance vigente y criterios de diseno compatibles con la app.</p>
+          <span class="cta">Abrir documentacion</span>
+        </a>
+
+        <a class="card" href="./02-branding/index.html">
+          <span class="chip">Branding</span>
+          <h3>Logo, paleta y tipografia</h3>
+          <p>Activos de marca y lineamientos visuales alineados con el producto real.</p>
+          <span class="cta">Abrir branding</span>
+        </a>
+
+        <a class="card" href="./03-mockups/index.html">
+          <span class="chip">Mockups</span>
+          <h3>Mockups versionados</h3>
+          <p>Galerias basadas en capturas reales de desktop y mobile, organizadas por version.</p>
+          <span class="cta">Abrir mockups</span>
+        </a>
+
+        <a class="card" href="./06-auditorias-visuales/index.html">
+          <span class="chip">Auditorias</span>
+          <h3>Fuente de verdad visual</h3>
+          <p>Cortes visuales del sistema real para documentar el estado de la interfaz.</p>
+          <span class="cta">Abrir auditorias</span>
+        </a>
+
+        <a class="card" href="./07-propuestas/index.html">
+          <span class="chip">Propuestas</span>
+          <h3>Mejoras UX por version</h3>
+          <p>Propuestas separadas por linea de trabajo y version para comparar avances con claridad.</p>
+          <span class="cta">Abrir propuestas</span>
+        </a>
+
+        <a class="card" href="./08-revisiones/index.html">
+          <span class="chip">Revision</span>
+          <h3>Analisis de implementaciones</h3>
+          <p>Lecturas criticas de lo que desarrollo implementa para decidir la siguiente iteracion.</p>
+          <span class="cta">Abrir revisiones</span>
+        </a>
+      </section>
+    </main>
+  </body>
+</html>

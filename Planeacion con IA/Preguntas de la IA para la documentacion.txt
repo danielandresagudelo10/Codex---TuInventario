@@ -1,0 +1,197 @@
+Bloque 1: Visión del negocio
+
+¿Cuál es la idea de negocio en una frase clara?
+¿Qué problema real resuelve?
+¿Quién es el usuario principal?
+¿Qué tipos de usuario existirán? Ejemplo: cliente, administrador, vendedor, soporte.
+¿Cuál es el objetivo principal del MVP?
+¿Qué cosas son imprescindibles en la primera versión?
+¿Qué cosas quieres dejar para una segunda fase?
+¿Cómo sabrás que el proyecto fue un éxito?
+¿Tienes competidores o referencias parecidas?
+¿Qué hace diferente tu idea frente a esas referencias?
+Bloque 2: Dominio y reglas de negocio
+11. ¿Cuál es el flujo principal del negocio de principio a fin?
+12. ¿Qué acciones puede hacer cada tipo de usuario?
+13. ¿Qué acciones no puede hacer cada tipo de usuario?
+14. ¿Qué datos son obligatorios para operar el negocio?
+15. ¿Qué validaciones importantes deben cumplirse?
+16. ¿Qué reglas cambian según el tipo de usuario?
+17. ¿Qué eventos importantes existen en el negocio? Ejemplo: registro, compra, reserva, aprobación.
+18. ¿Qué estados puede tener cada entidad importante? Ejemplo: pedido pendiente, pagado, cancelado.
+19. ¿Qué condiciones disparan cambios de estado?
+20. ¿Qué reglas nunca deben romperse aunque haya errores?
+21. ¿Hay cálculos de negocio? Ejemplo: comisiones, impuestos, descuentos, prioridades.
+22. ¿Hay fechas límite, vencimientos o ventanas de tiempo importantes?
+23. ¿Hay restricciones por país, ciudad, moneda o idioma?
+24. ¿Hay procesos manuales que luego quieras automatizar?
+
+Bloque 3: Usuarios y autenticación
+25. ¿Cómo se registran los usuarios?
+26. ¿Habrá login normal con email y contraseña, social login o ambos?
+27. ¿Necesitas verificación por correo?
+28. ¿Necesitas recuperación de contraseña?
+29. ¿Habrá roles y permisos?
+30. ¿Qué permisos exactos tendrá cada rol?
+31. ¿Necesitas perfil de usuario editable?
+32. ¿Necesitas auditoría de acciones? Ejemplo: quién creó, editó o eliminó algo.
+33. ¿Necesitas sesiones, JWT, refresh token o te da igual mientras esté bien hecho?
+34. ¿Habrá usuarios bloqueados, suspendidos o eliminados lógicamente?
+
+Bloque 4: Funcionalidades del frontend
+35. ¿Qué pantallas quieres sí o sí en el MVP?
+36. ¿Qué puede hacer el usuario en cada pantalla?
+37. ¿Necesitas panel de administración?
+38. ¿Necesitas dashboard con métricas?
+39. ¿Necesitas buscadores, filtros, paginación o tablas?
+40. ¿Necesitas formularios largos o procesos paso a paso?
+41. ¿Necesitas carga de archivos o imágenes?
+42. ¿Necesitas notificaciones dentro de la app?
+43. ¿Necesitas responsive móvil desde el inicio?
+44. ¿Quieres un estilo visual serio, moderno, minimalista, corporativo, premium u otro?
+45. ¿Tienes colores, logo, tipografías o identidad visual?
+46. ¿Qué referencias visuales te gustan?
+47. ¿Necesitas accesibilidad básica o avanzada?
+48. ¿Necesitas varios idiomas?
+49. ¿Qué partes del front son críticas para la experiencia del usuario?
+50. ¿Qué errores de UX quieres evitar a toda costa?
+
+Bloque 5: Funcionalidades del backend
+51. ¿Qué módulos debe tener el backend? Ejemplo: usuarios, productos, pedidos, pagos.
+52. ¿Qué operaciones CRUD necesita cada módulo?
+53. ¿Qué endpoints consideras obligatorios?
+54. ¿Habrá procesos automáticos o programados?
+55. ¿Necesitas envío de correos?
+56. ¿Necesitas generación de PDFs, reportes o exportaciones?
+57. ¿Necesitas integraciones externas? Ejemplo: pagos, mapas, WhatsApp, SMS.
+58. ¿Necesitas WebSockets o tiempo real?
+59. ¿Quieres API REST o estás abierto a GraphQL?
+60. ¿Necesitas versionado de API?
+61. ¿Necesitas logs de negocio además de logs técnicos?
+62. ¿Qué errores de backend deben tener manejo especial?
+
+Bloque 6: Base de datos
+63. ¿Qué entidades principales imaginas? Ejemplo: usuario, pedido, producto, reserva.
+64. ¿Qué campos clave tendría cada entidad?
+65. ¿Qué relaciones ves entre entidades?
+66. ¿Qué datos deben ser únicos?
+67. ¿Qué datos deben ser obligatorios?
+68. ¿Qué datos deberían tener historial o trazabilidad?
+69. ¿Qué entidades no se pueden borrar físicamente?
+70. ¿Necesitas soft delete?
+71. ¿Necesitas datos iniciales semilla?
+72. ¿Qué volumen de datos esperas al inicio?
+73. ¿Qué volumen de datos esperas en 6-12 meses?
+74. ¿Prefieres PostgreSQL, MySQL o te da igual si se justifica?
+75. ¿Quieres usar migraciones desde el principio?
+76. ¿Necesitas que la IA prepare la base local y luego la deje lista para migrar a nube?
+77. ¿Qué proveedor gratis te interesa más a futuro? Ejemplo: Supabase, Neon, Railway, Render, PlanetScale.
+
+Bloque 7: Pruebas y calidad
+78. ¿Qué tan estricto quieres que sea el proyecto con testing?
+79. ¿Quieres tests unitarios en frontend?
+80. ¿Quieres tests unitarios en backend?
+81. ¿Quieres tests de integración para API y base de datos?
+82. ¿Quieres tests end-to-end del flujo principal?
+83. ¿Qué flujos deben estar obligatoriamente cubiertos por pruebas?
+84. ¿Quieres cobertura mínima?
+85. ¿Quieres linting y formateo automáticos?
+86. ¿Quieres reglas de calidad de código concretas? Ejemplo: nombres, estructura, comentarios, DTOs, services, hooks.
+87. ¿Quieres que toda decisión importante quede documentada?
+
+Bloque 8: Seguridad
+88. ¿El proyecto manejará datos sensibles?
+89. ¿Habrá datos personales, financieros o documentos?
+90. ¿Necesitas cifrado de algún dato?
+91. ¿Necesitas control de intentos fallidos de login?
+92. ¿Necesitas rate limiting?
+93. ¿Necesitas permisos por recurso además de por rol?
+94. ¿Necesitas registro de cambios críticos?
+95. ¿Hay requisitos legales o normativos? Ejemplo: GDPR, habeas data, facturación.
+96. ¿Qué riesgos te preocupan más: robo de cuenta, fraude, pérdida de datos, errores humanos?
+
+Bloque 9: Infraestructura y despliegue
+97. ¿Quieres que el proyecto se ejecute localmente con Docker o sin Docker?
+98. ¿Quieres que la documentación deje todo listo para desarrollo local con un solo comando?
+99. ¿Quieres separar frontend y backend en repositorios distintos o uno solo?
+100. ¿Quieres monorepo o proyectos independientes?
+101. ¿Qué entorno quieres contemplar? Ejemplo: local, staging, producción.
+102. ¿Quieres CI/CD desde el inicio?
+103. ¿Dónde te gustaría desplegar el frontend?
+104. ¿Dónde te gustaría desplegar el backend?
+105. ¿Dónde te gustaría alojar la base de datos más adelante?
+106. ¿Necesitas almacenamiento de archivos?
+107. ¿Necesitas variables de entorno documentadas?
+108. ¿Quieres manual de despliegue paso a paso?
+
+Bloque 10: Documentación para la otra IA
+109. ¿Quieres que la documentación esté pensada para Codex, Cursor, Claude, otra IA o sea neutral?
+110. ¿Qué significa para ti “skills”? Ejemplo: prompts reutilizables, instrucciones del sistema, checklists, plantillas de tareas.
+111. ¿Quieres skills separadas por frontend, backend, base de datos, testing, documentación y DevOps?
+112. ¿Quieres prompts secuenciales? Ejemplo: primero analizar, luego diseñar, luego implementar, luego probar.
+113. ¿Quieres que cada skill tenga objetivo, entradas, salidas, pasos, restricciones y criterios de aceptación?
+114. ¿Quieres que cada prompt fuerce a la IA a documentar lo que cambió antes de seguir?
+115. ¿Quieres que haya prompts específicos para crear código y otros solo para revisión?
+116. ¿Quieres archivos de reglas globales que toda IA deba obedecer?
+117. ¿Quieres plantillas para historias de usuario, entidades, endpoints y pantallas?
+118. ¿Quieres una hoja de ruta completa de ejecución por fases?
+119. ¿Quieres checklist de “listo para producción”?
+120. ¿Quieres un archivo maestro que explique en qué orden leer todos los archivos?
+
+Bloque 11: Preferencias técnicas
+121. ¿Quieres React con JavaScript o TypeScript?
+122. ¿Quieres Vite, Next.js o React puro con Vite?
+123. ¿Quieres una librería UI o CSS libre? Ejemplo: Tailwind, MUI, shadcn, CSS Modules.
+124. ¿Quieres manejo de estado global? Si sí, ¿cuál prefieres?
+125. ¿Quieres React Router?
+126. ¿Quieres Spring Boot con Java 17, 21 u otra versión?
+127. ¿Quieres arquitectura por capas clásica o una más modular?
+128. ¿Quieres JPA/Hibernate?
+129. ¿Quieres documentación de API con Swagger/OpenAPI?
+130. ¿Quieres MapStruct, Lombok o prefieres evitar dependencias extra?
+131. ¿Quieres manejo de errores con formato estándar?
+132. ¿Quieres logs estructurados?
+133. ¿Quieres Dockerfiles y docker-compose desde el inicio?
+
+Bloque 12: Operación real del negocio
+134. ¿Quién va a usar primero esta aplicación en la vida real?
+135. ¿Cuántos usuarios simultáneos esperas inicialmente?
+136. ¿Habrá soporte humano detrás del sistema?
+137. ¿Qué tareas hace hoy el negocio sin software?
+138. ¿Qué parte quieres automatizar primero?
+139. ¿Qué parte sería más costosa si queda mal hecha?
+140. ¿Qué parte generaría más dinero o ahorro si sale bien?
+141. ¿Qué parte necesita máxima confiabilidad?
+142. ¿Qué parte puede ser simple en la primera versión sin problema?
+
+Bloque 13: Entregables que quieres que yo genere
+143. ¿Quieres que la documentación final esté en español, inglés o bilingüe?
+144. ¿Quieres nombres de archivos y carpetas en inglés o español?
+145. ¿Quieres prompts muy estrictos y largos, o cortos y accionables?
+146. ¿Quieres ejemplos dentro de cada archivo?
+147. ¿Quieres diagramas? Ejemplo: flujo, arquitectura, entidades.
+148. ¿Quieres historias de usuario formales?
+149. ¿Quieres criterios de aceptación tipo QA?
+150. ¿Quieres backlog priorizado?
+151. ¿Quieres definición técnica de endpoints y DTOs aunque todavía no exista el código?
+152. ¿Quieres modelo relacional detallado con tablas, columnas, índices y constraints?
+153. ¿Quieres documento de riesgos del proyecto?
+154. ¿Quieres documento de decisiones de arquitectura?
+155. ¿Quieres guía para que otra IA no rompa consistencia entre archivos?
+
+Bloque 14: Cierre
+156. ¿Cómo se llama el proyecto?
+157. ¿Tienes ya un dominio o nombre comercial?
+158. ¿Hay algo que no te haya preguntado y sea crítico?
+159. ¿Hay algo que no quieres que la IA haga de ninguna manera?
+160. ¿Quieres que la documentación apunte a un MVP rápido o a una base sólida para escalar?
+
+Si quieres hacerlo ordenado, respóndeme primero solo estos 20 números para arrancar fuerte:
+1, 3, 4, 5, 6, 11, 12, 18, 25, 29, 35, 44, 51, 63, 74, 78, 88, 97, 109, 156
+
+Cuando me respondas, yo haré lo siguiente:
+
+Te sintetizo el proyecto en lenguaje claro.
+Detecto huecos o contradicciones.
+Te preparo la estructura exacta de carpetas y archivos.
+Empiezo a redactar la documentación completa para que otra IA pueda construir todo desde cero.

@@ -1,0 +1,18 @@
+Descargarlo y ejecutarlo.
+git clone https://github.com/danielandresagudelo10/TuInventario.git
+cd TuInventario
+docker compose up --build
+
+
+Apagarlo
+cd "C:\Users\USUARIO\OneDrive\Documents\TuInventario\TuInventario-app"
+docker compose down
+
+
+Correrlo
+cd "C:\Users\USUARIO\OneDrive\Documents\TuInventario\TuInventario-app"
+docker compose up -d
+
+
+Cuando cambio de código volverlo a correr
+docker compose up --build -d

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mockups versionados - TuInventario</title>
+    <link rel="icon" href="../02-branding/logos/tuinventario-logo-mark.svg" type="image/svg+xml" />
+    <style>
+      body {
+        margin: 0;
+        font-family: "Segoe UI", Inter, system-ui, sans-serif;
+        background: linear-gradient(180deg, #f8fbfd 0%, #eef5f7 100%);
+        color: #1d2735;
+      }
+      main { max-width: 960px; margin: 0 auto; padding: 48px 24px 64px; }
+      .hero, .card {
+        background: rgba(255,255,255,0.94);
+        border: 1px solid #d8e1e8;
+        border-radius: 28px;
+        box-shadow: 0 24px 60px rgba(15,23,42,0.08);
+      }
+      .hero { padding: 28px; }
+      .eyebrow {
+        margin: 0 0 8px;
+        text-transform: uppercase;
+        letter-spacing: 0.24em;
+        font-size: 12px;
+        color: #1b7da7;
+        font-weight: 700;
+      }
+      h1, h2, p { margin: 0; }
+      h1 { font-size: clamp(2rem, 4vw, 3rem); }
+      p { color: #5f7184; line-height: 1.6; }
+      .grid { display: grid; gap: 18px; margin-top: 24px; }
+      .card { padding: 22px; }
+      .tag {
+        display: inline-flex;
+        padding: 8px 12px;
+        border-radius: 999px;
+        background: #dff1ea;
+        color: #020617;
+        font-size: 0.78rem;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+      a { color: #1b7da7; text-decoration: none; font-weight: 700; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <section class="hero">
+        <p class="eyebrow">03-mockups</p>
+        <h1>Galerias versionadas del producto</h1>
+        <p>
+          Aqui se guardan los mockups derivados de capturas reales del sistema.
+          Cada nueva etapa debe entrar como una nueva version.
+        </p>
+      </section>
+
+      <section class="grid">
+        <article class="card">
+          <span class="tag">v1.0</span>
+          <h2 style="margin-top: 14px;">Base visual inicial alineada con la app real</h2>
+          <p style="margin-top: 10px;">
+            Incluye galeria desktop, galeria mobile y preview de reportes basada en el corte visual auditado.
+          </p>
+          <p style="margin-top: 14px;"><a href="./v1.0/index.html">Abrir mockups v1.0</a></p>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>

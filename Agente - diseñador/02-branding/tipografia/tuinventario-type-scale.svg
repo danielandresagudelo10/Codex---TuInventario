@@ -1,0 +1,19 @@
+<svg width="1180" height="420" viewBox="0 0 1180 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <title>TuInventario type scale</title>
+  <rect width="1180" height="420" rx="28" fill="#F8FAFC"/>
+  <text x="48" y="64" fill="#1D2735" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="32" font-weight="700">Tipografia compatible con la UI actual</text>
+  <text x="48" y="98" fill="#5B6676" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="18" font-weight="500">Referencia para mockups y piezas sin alterar el tono sobrio del producto</text>
+
+  <text x="48" y="156" fill="#5B6676" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="14" font-weight="600" letter-spacing="4">KICKER / TRACKING AMPLIO</text>
+  <text x="48" y="214" fill="#1D2735" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="42" font-weight="700">Panel operativo de inventario</text>
+  <text x="48" y="258" fill="#1D2735" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="28" font-weight="600">Tarjetas, formularios y reportes claros</text>
+  <text x="48" y="300" fill="#5B6676" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="20" font-weight="500">Texto de apoyo para contexto, ayuda y estado general.</text>
+  <text x="48" y="338" fill="#1B7DA7" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="18" font-weight="600">Accion principal y enlaces de decision</text>
+
+  <rect x="720" y="124" width="392" height="212" rx="28" fill="white" stroke="#D3DBE3" stroke-width="2"/>
+  <text x="756" y="166" fill="#5B6676" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="14" font-weight="600" letter-spacing="3">GUIA RAPIDA</text>
+  <text x="756" y="206" fill="#1D2735" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="20" font-weight="600">Fuente sugerida para mockups</text>
+  <text x="756" y="238" fill="#1D2735" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="18">Inter / Segoe UI / system-ui</text>
+  <text x="756" y="278" fill="#5B6676" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="17">Evitar fuentes display o demasiado</text>
+  <text x="756" y="304" fill="#5B6676" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="17">corporativas si rompen la interfaz actual.</text>
+</svg>
